@@ -1,0 +1,240 @@
+{
+    "vm_kind": "potato",
+    "startup": false,
+    "com_port": "Auto",
+    "hardware": {
+        "fade_time": 2000,
+        "hold_time": 2000,
+        "scroll_sens": 1,
+        "tolerance": 30
+    },
+    "analog": {
+        "a0": {
+            "label": "Bass",
+            "map_func": "eq",
+            "target": "strip[7].bass"
+        },
+        "a1": {
+            "label": "Mids",
+            "map_func": "eq",
+            "target": "strip[7].mid"
+        },
+        "a2": {
+            "label": "Treble",
+            "map_func": "eq",
+            "target": "strip[7].treble"
+        },
+        "a3": {
+            "label": "SM57",
+            "map_func": "gain",
+            "target": "strip[1].gain"
+        },
+        "a4": {
+            "label": "Volume",
+            "map_func": "gain",
+            "target": "strip[7].gain"
+        }
+    },
+    "touch": {
+        "t1": {
+            "target": "strip[7].A2"
+        },
+        "t2": {
+            "target": "strip[7].A3"
+        },
+        "t3": {
+            "target": "strip[0].B1"
+        },
+        "t4": {
+            "target": "command.restart"
+        }
+    },
+    "categories": [
+        {
+            "name": "Study",
+            "macros": [
+                {
+                    "name": "Physics Wallah",
+                    "type": "URL",
+                    "target": "https://www.pw.live/study-v2/batches/698ad3519549b300a5e1cc6a/khazana/62cc7a39ea773600110bec2f/62cc853e8f90fa001898321e/69c26956fa700930d075a818/khazana-topics/69c26a3fb32e4433dfa33951/content?topicName=Ch+04+%3A+Motion+in+a+Straight+Line&topicId=69c26a3fb32e4433dfa33951&isPurchased=true&year=&teacherId=&categoryName=",
+                    "show_cmd": false
+                },
+                {
+                    "name": "ChatGPT",
+                    "type": "URL",
+                    "target": "https://chatgpt.com",
+                    "show_cmd": false
+                },
+                {
+                    "name": "Gemini",
+                    "type": "URL",
+                    "target": "https://gemini.google.com",
+                    "show_cmd": false
+                },
+                {
+                    "name": "RoseValley",
+                    "type": "URL",
+                    "target": "https://www.rosevalleyadc.com/index.aspx",
+                    "show_cmd": false
+                },
+                {
+                    "name": "Gmail",
+                    "type": "URL",
+                    "target": "https://gmail.com",
+                    "show_cmd": false
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "macros": [
+                {
+                    "name": "YT Music",
+                    "type": "URL",
+                    "target": "https://music.youtube.com/",
+                    "show_cmd": false
+                },
+                {
+                    "name": "Spotify",
+                    "type": "URL",
+                    "target": "https://open.spotify.com/",
+                    "show_cmd": false
+                }
+            ]
+        },
+        {
+            "name": "Chat",
+            "macros": [
+                {
+                    "name": "Discord",
+                    "type": "App",
+                    "target": "C:\\Users\\Mayukh\\Desktop\\Discord.lnk",
+                    "show_cmd": false
+                },
+                {
+                    "name": "Telegram",
+                    "type": "App",
+                    "target": "C:\\Users\\Mayukh\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Telegram Desktop\\Telegram.lnk",
+                    "show_cmd": false
+                },
+                {
+                    "name": "WhatsApp",
+                    "type": "Command",
+                    "target": "cmd.exe /c start whatsapp:",
+                    "show_cmd": false
+                },
+                {
+                    "name": "Instagram",
+                    "type": "URL",
+                    "target": "https://instagram.com",
+                    "show_cmd": false
+                },
+                {
+                    "name": "Anime",
+                    "type": "URL",
+                    "target": "https://animepahe.com",
+                    "show_cmd": false
+                }
+            ]
+        },
+        {
+            "name": "Server",
+            "macros": [
+                {
+                    "name": "Start",
+                    "type": "Command",
+                    "target": "cd /d D:\\Server && start.bat && start ",
+                    "show_cmd": true
+                },
+                {
+                    "name": "Stop",
+                    "type": "Command",
+                    "target": "cd /d D:\\Server && stop.bat",
+                    "show_cmd": true
+                }
+            ]
+        }
+    ],
+    "pc_macros": [
+        {
+            "name": "Physics Wallah",
+            "type": "URL",
+            "target": "pw.live",
+            "show_cmd": false
+        },
+        {
+            "name": "YouTube",
+            "type": "URL",
+            "target": "youtube.com",
+            "folder": null
+        },
+        {
+            "name": "Anime",
+            "type": "URL",
+            "target": "animepahe.com",
+            "folder": null
+        },
+        {
+            "name": "1D Motion",
+            "type": "URL",
+            "target": "https://www.pw.live/study-v2/batches/698ad3519549b300a5e1cc6a/khazana/62cc7a39ea773600110bec2f/62cc853e8f90fa001898321e/69c26956fa700930d075a818/khazana-topics/69c26a3fb32e4433dfa33951/content?topicName=Ch+04+%3A+Motion+in+a+Straight+Line&topicId=69c26a3fb32e4433dfa33951&isPurchased=true&year=&teacherId=&categoryName=",
+            "folder": null
+        },
+        {
+            "name": "Errors",
+            "type": "URL",
+            "target": "https://www.pw.live/study-v2/batches/698ad3519549b300a5e1cc6a/khazana/62cc7a39ea773600110bec2f/62cc853e8f90fa001898321e/69c26956fa700930d075a818/khazana-topics/69c26a3fb32e4433dfa33951/content?topicName=Ch+05+%3A+Errors+and+Measurements&topicId=69c26a46413a9289779fd2b6&isPurchased=true&year=&teacherId=&categoryName=",
+            "folder": null
+        },
+        {
+            "name": "2D Motion",
+            "type": "URL",
+            "target": "https://www.pw.live/study-v2/batches/698ad3519549b300a5e1cc6a/khazana/62cc7a39ea773600110bec2f/62cc853e8f90fa001898321e/69c26956fa700930d075a818/khazana-topics/69c26a3fb32e4433dfa33951/content?topicName=Ch+06+%3A+Motion+in+a+Plane&topicId=69c26a47fed6d8e52cc2ea53&isPurchased=true&year=&teacherId=&categoryName=",
+            "folder": null
+        },
+        {
+            "name": "NLM",
+            "type": "URL",
+            "target": "https://www.pw.live/study-v2/batches/698ad3519549b300a5e1cc6a/khazana/62cc7a39ea773600110bec2f/62cc853e8f90fa001898321e/69c26956fa700930d075a818/khazana-topics/69c26a3fb32e4433dfa33951/content?topicName=Ch+07+%3A+Laws+of+Motion&topicId=69c26a4df269271e6eadf3a6&isPurchased=true&year=&teacherId=&categoryName=",
+            "folder": null
+        },
+        {
+            "name": "Circular",
+            "type": "URL",
+            "target": "https://www.pw.live/study-v2/batches/698ad3519549b300a5e1cc6a/khazana/62cc7a39ea773600110bec2f/62cc853e8f90fa001898321e/69c26956fa700930d075a818/khazana-topics/69c26a3fb32e4433dfa33951/content?topicName=Ch+08+%3A+Circular+Motion&topicId=69c26a52156fa2d4173fec2a&isPurchased=true&year=&teacherId=&categoryName=",
+            "folder": null
+        },
+        {
+            "name": "Work Power Energy",
+            "type": "URL",
+            "target": "https://www.pw.live/study-v2/batches/698ad3519549b300a5e1cc6a/khazana/62cc7a39ea773600110bec2f/62cc853e8f90fa001898321e/69c26956fa700930d075a818/khazana-topics/69c26a3fb32e4433dfa33951/content?topicName=Ch+08+%3A+Circular+Motion&topicId=69c26a52156fa2d4173fec2a&isPurchased=true&year=&teacherId=&categoryName=",
+            "folder": null
+        },
+        {
+            "name": "Center Of Mass",
+            "type": "URL",
+            "target": "https://www.pw.live/study-v2/batches/698ad3519549b300a5e1cc6a/khazana/62cc7a39ea773600110bec2f/62cc853e8f90fa001898321e/69c26956fa700930d075a818/khazana-topics/69c26a3fb32e4433dfa33951/content?topicName=Ch+10+%3A+Centre+of+Mass&topicId=69c26a59974b391b3b6031be&isPurchased=true&year=&teacherId=&categoryName=",
+            "folder": null
+        }
+    ],
+    "pc_menu": [
+        {
+            "name": "xhamster1.desi",
+            "type": "URL",
+            "target": "pw.live",
+            "folder": null
+        },
+        {
+            "name": "Physics Wallah",
+            "type": "URL",
+            "target": "pw.live",
+            "folder": null
+        },
+        {
+            "name": "Arduino ide",
+            "type": "App",
+            "target": "C:/Program Files/Arduino IDE/Arduino IDE.exe",
+            "folder": null
+        }
+    ]
+}
